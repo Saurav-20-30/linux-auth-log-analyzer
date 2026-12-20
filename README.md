@@ -48,6 +48,14 @@ python3 log_analyzer.py
 
 The program may ask for your sudo password to access SSH authentication logs.
 
+## Screenshots
+
+### Program Output
+![Program Output](screenshots/Program.png)
+
+### Generated Security Report
+![Security Report](screenshots/Report.png)
+
 ## Project Purpose
 
 This project was created to understand Linux authentication logs, basic security monitoring, and the detection of suspicious SSH login activity.
