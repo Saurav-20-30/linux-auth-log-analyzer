@@ -51,10 +51,10 @@ The program may ask for your sudo password to access SSH authentication logs.
 ## Screenshots
 
 ### Program Output
-![Program Output](screenshots/Program.png)
+![Program Output](Screenshots/Program.png)
 
 ### Generated Security Report
-![Security Report](screenshots/Report.png)
+![Security Report](Screenshots/Report.png)
 
 ## Project Purpose
 
